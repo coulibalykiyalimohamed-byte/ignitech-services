@@ -613,15 +613,14 @@ ul {
 }
 
 .zone-item--beyond {
-  color: var(--orange);
-  font-weight: 600;
+  color: rgba(255,255,255,0.8); font-weight: 400;
 }
 
 .zone-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.6);
   flex-shrink: 0;
 }
 
