@@ -547,7 +547,15 @@ ul {
 .intervention .section-subtitle {
   color: rgba(255,255,255,0.65);
 }
-
+.intervention .btn--secondary {
+  color: var(--blanc);
+  border-color: var(--orange);
+}
+.intervention .btn--secondary:hover,
+.intervention .btn--secondary:focus-visible {
+  background: var(--orange);
+  color: var(--blanc);
+}
 .intervention-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
