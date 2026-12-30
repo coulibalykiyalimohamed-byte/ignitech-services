@@ -588,6 +588,7 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  margin: 28px 0 32px;
 }
 
 .zone-item {
@@ -1611,8 +1612,7 @@ quand section contact visible */
 }
 /* Liens dans le texte des pages */
 .service-desc a,
-.apropos-desc a,
-.intervention-zones a,
+.intervention-zones a:not(.btn),
 .pourquoi-desc a,
 .faq-answer a {
   color: #E8650A;
@@ -1621,8 +1621,7 @@ quand section contact visible */
   text-underline-offset: 3px;
 }
 .service-desc a:hover,
-.apropos-desc a:hover,
-.intervention-zones a:hover,
+.intervention-zones a:not(.btn):hover,
 .pourquoi-desc a:hover,
 .faq-answer a:hover {
   text-decoration-thickness: 2px;
